@@ -1,0 +1,18 @@
+[2026-12-07 15:29:52]
+You: my name is Hassan
+AI: Hello Hassan. How can I help you today?
+----------------------------------------
+[2026-12-07 15:30:14]
+You: im running a local chat session for u in a stored in a chat object with python, so u should have remembered my name. What's my name.
+AI: Your name is Hassan. 
+
+*(Note: Unless your local script specifically includes my past responses in the prompt history for each new turn, I only know what is provided in the current context window.)*
+----------------------------------------
+[2026-12-07 15:30:40]
+You: of course i know that, im sending my entire chat histry over the steam with my latest query
+AI: Understood. With the history included, I have full context. How can I assist you further, Hassan?
+----------------------------------------
+[2026-12-07 15:31:02]
+You: good thats it for now
+AI: Alright, Hassan. Let me know whenever you need anything else.
+----------------------------------------

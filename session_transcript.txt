@@ -1,0 +1,37 @@
+You: my name is Hassan
+
+AI: Hello Hassan
+
+AI: . How can I help you today?
+
+AI: 
+
+You: im running a local chat session for u in a stored in a chat object with python, so u should have remembered my name. What's my name.
+
+AI: Your name
+
+AI:  is Hassan. 
+
+*(Note: Unless your local script specifically includes my past
+
+AI:  responses in the prompt history for each new turn, I only know what is provided in the current context window.)*
+
+AI: 
+
+You: of course i know that, im sending my entire chat histry over the steam with my latest query
+
+AI: Understood
+
+AI: . With the history included, I have full context. How can I assist you further
+
+AI: , Hassan?
+
+AI: 
+
+You: good thats it for now
+
+AI: Alright
+
+AI: , Hassan. Let me know whenever you need anything else.
+
+AI: 
